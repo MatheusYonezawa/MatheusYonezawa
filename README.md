@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.jpg" alt="The Green Aether Valley — Under the Grey Tide" width="100%">
+<img src="./Gemini_Generated_Image_846369b0a2c4d881.jpeg" alt="The Green Aether Valley — Under the Grey Tide" width="100%">
 
 </div>
 
