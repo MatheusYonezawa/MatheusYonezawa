@@ -1,5 +1,11 @@
 <div align="center">
 
+<img src="./banner.jpg" alt="The Green Aether Valley — Under the Grey Tide" width="100%">
+
+</div>
+
+<div align="center">
+
 # Olá! Eu sou o Matheus Akira 👋
 
 ### 🎮 Criador de jogos indie · Godot
