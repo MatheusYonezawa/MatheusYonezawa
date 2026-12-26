@@ -1,49 +1,58 @@
+<div align="center">
+
+# Olá! Eu sou o Matheus Akira 👋
+
+### 🎮 Criador de jogos indie · Godot
+
+Construindo mundos vivos, um sistema de cada vez.
+Me encontrei na área de TI quando era mais novo, formatando WinXP —
+hoje faço jogos.
+
+<a href="https://www.linkedin.com/in/matheus-yonezawa-ba7534287/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
+<a href="mailto:yonezawa.matheus@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
+
+</div>
+
+---
+
+## 🌿 Em desenvolvimento
+
+### O Vale do Éter-Verde — Sob a Maré Cinzenta
+Jogo de construção e logística em Godot: uma vila que nasce do zero,
+com moradores, famílias, estradas, produção e defesa contra a
+Maré Cinzenta. Transporte feito por gente, não por esteira —
+tudo passa pelo Depósito.
+
+`Godot 4` · `GDScript` · `simulação` · `logística`
+
+### 🌱 Jardim do Brotinho
+App infantil calmo, pensado para crianças neurodivergentes,
+a caminho da Google Play.
+
+`Capacitor` · `JavaScript` · `Android`
+
+---
+
+## 🛠️ Ferramentas e Tecnologias
+
+![Godot](https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godot-engine&logoColor=white)
+![GDScript](https://img.shields.io/badge/GDScript-355570?style=for-the-badge&logo=godot-engine&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+## 📚 Comecei por aqui
+
+Os repositórios antigos são da época de estudo (2023): Python/Django
+e Java, de quando eu era back-end. Ficam como registro do caminho
+até os jogos.
+
+---
 
 <div align="center">
 
-### Olá! Eu sou o Matheus Akira 
-
-<img width="200" src="https://media.tenor.com/5iiD6jOOCuAAAAAC/quby-high-five.gif">
-</div>
-<br>
-
-<div align="center">
-Desenvolvedora Back-end, me encontrei na área de TI quando era mais novo formatando WinXP <br> 
-Formado em técnico e hoje em dia programo voltado em Back-end 
-<br>
-
-Pergute-me sobre qualquer dúvida nas redes 💬 <br>
-<br>
-<img width="100" src="https://media.tenor.com/t7EtpauuodgAAAAC/quby-chan-thumbs-up.gif">
-</div>
-
-<br>
-
-<br>
- <a href="https://www.linkedin.com/in/matheus-yonezawa-ba7534287/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
- <a href = "mailto:yonezawa.matheus@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-
-  <br>
-<br>
-<div align='center'>
-  <img height="150rem" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=MatheusYonezawa&layout=compact&langs_count=16&theme=dark"/>
-<!--   <img height="150rem" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=oc-garcia&hide=prs,issues,contribs&&show_icons=true&theme=dark&include_all_commits=true&count_private=true"/> -->
-    <br>
-
-## Ferramentas e Tecnologias
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="40" height="40" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original-wordmark.svg" width="40" height="40" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" width="40" height="40" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="40" height="40" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original-wordmark.svg" width="40" height="40" />
-
-
-## Estou aprendendo <img width="50" src="https://media.tenor.com/My3gK08AOq8AAAAC/quby-quby-sticker.gif">
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"  width="40" height="40" />
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg"  width="40" height="40" />
-
-
+*Onde o Éter ainda respira limpo... a alvorada se defende de pé.*
 
 </div>
